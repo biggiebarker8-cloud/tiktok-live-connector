@@ -13,7 +13,7 @@ importers:
         version: 2.2.5
       '@eulerstream/euler-api-sdk':
         specifier: 0.3.0
-        version: 0.3.0
+        version: 0.3.0(debug@4.4.3)
       got:
         specifier: ^15.0.3
         version: 15.0.3
@@ -44,7 +44,7 @@ importers:
         version: 8.18.1
       axios:
         specifier: ^1.15.2
-        version: 1.15.2
+        version: 1.15.2(debug@4.4.3)
       cpx:
         specifier: ^1.5.0
         version: 1.5.0
@@ -763,6 +763,9 @@ packages:
   '@eulerstream/euler-api-sdk@0.3.0':
     resolution: {integrity: sha512-QvMdqxwhmPF8bkBAPbInmndR3wT0fGZazCD7wGI+w9XU+bAbrawOAEA/xuGEUk7MsrP0MJDnfSvJ18vAHSFcTA==}
     engines: {node: '>=10.0.0'}
+    deprecated: |-
+      Moved to 'tiktok-live-api-sdk' — 
+        https://www.npmjs.com/package/tiktok-live-api-sdk
 
   '@jridgewell/gen-mapping@0.3.13':
     resolution: {integrity: sha512-2kkt/7niJ6MgEPxF0bYdQ6etZaA+fQvDcLKckhy1yIQOzaoKjBBjSj63/aLVjYE3qhRt5dvM+uUyfCg6UKCBbA==}
@@ -1886,8 +1889,8 @@ packages:
     resolution: {integrity: sha512-e5ISH9xMYU0DzrT+jl8q2ze9D6eWBto+I8CNpe+VI+K2J/F/k3PdkdTdz4wvGVH4NTpo+NRYTVIuMQEMMcsLqg==}
     engines: {node: ^12.20.0 || ^14.13.1 || >=16.0.0}
 
-  minimatch@3.1.2:
-    resolution: {integrity: sha512-J7p63hRiAjw1NDEww1W7i37+ByIrOWO5XQQAzZ3VOcL0PNybwpfmV/N05zFAzwQ9USyEcX6t3UO+K5aqBQOIHw==}
+  minimatch@3.1.5:
+    resolution: {integrity: sha512-VgjWUsnnT6n+NUk6eZq77zeFdpW2LWDzP6zFGrCbHXiYNul5Dzqk2HHQ5uFH2DNW5Xbp8+jVzaeNt94ssEEl4w==}
 
   minimist@1.2.8:
     resolution: {integrity: sha512-2yyAR8qBkN3YuheJanUpWC5U3bb5osDywNB8RzDVlDwDHbocAJveqqj1u8+SVD7jkWT4yvsHCpWqqWqAxb0zCA==}
@@ -2301,6 +2304,7 @@ packages:
   tsconfck@3.1.6:
     resolution: {integrity: sha512-ks6Vjr/jEw0P1gmOVwutM3B7fWxoWBL2KRDb1JfqGVawBmO5UsvmWOQFGHBPl5yxYz4eERr19E6L7NMv+Fej4w==}
     engines: {node: ^18 || >=20}
+    deprecated: unmaintained
     hasBin: true
     peerDependencies:
       typescript: ^5.0.0
@@ -3298,9 +3302,9 @@ snapshots:
   '@esbuild/win32-x64@0.27.7':
     optional: true
 
-  '@eulerstream/euler-api-sdk@0.3.0':
+  '@eulerstream/euler-api-sdk@0.3.0(debug@4.4.3)':
     dependencies:
-      axios: 1.15.2
+      axios: 1.15.2(debug@4.4.3)
     transitivePeerDependencies:
       - debug
 
@@ -3596,9 +3600,9 @@ snapshots:
 
   atob@2.1.2: {}
 
-  axios@1.15.2:
+  axios@1.15.2(debug@4.4.3):
     dependencies:
-      follow-redirects: 1.16.0
+      follow-redirects: 1.16.0(debug@4.4.3)
       form-data: 4.0.5
       proxy-from-env: 2.1.0
     transitivePeerDependencies:
@@ -3820,7 +3824,7 @@ snapshots:
       duplexer: 0.1.2
       glob: 7.2.3
       glob2base: 0.0.12
-      minimatch: 3.1.2
+      minimatch: 3.1.5
       mkdirp: 0.5.6
       resolve: 1.22.10
       safe-buffer: 5.2.1
@@ -4030,7 +4034,9 @@ snapshots:
 
   find-index@0.1.1: {}
 
-  follow-redirects@1.16.0: {}
+  follow-redirects@1.16.0(debug@4.4.3):
+    optionalDependencies:
+      debug: 4.4.3
 
   for-in@1.0.2: {}
 
@@ -4127,7 +4133,7 @@ snapshots:
       fs.realpath: 1.0.0
       inflight: 1.0.6
       inherits: 2.0.4
-      minimatch: 3.1.2
+      minimatch: 3.1.5
       once: 1.4.0
       path-is-absolute: 1.0.1
 
@@ -4390,7 +4396,7 @@ snapshots:
 
   mimic-response@4.0.0: {}
 
-  minimatch@3.1.2:
+  minimatch@3.1.5:
     dependencies:
       brace-expansion: 1.1.11
 
