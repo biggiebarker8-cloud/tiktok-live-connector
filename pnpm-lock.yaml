@@ -13,7 +13,7 @@ importers:
         version: 2.2.5
       '@eulerstream/euler-api-sdk':
         specifier: 0.3.0
-        version: 0.3.0
+        version: 0.3.0(debug@4.4.3)
       got:
         specifier: ^15.0.3
         version: 15.0.3
@@ -25,7 +25,7 @@ importers:
         version: 2.1.0
       ws:
         specifier: ^8.18.2
-        version: 8.18.2(bufferutil@4.0.9)(utf-8-validate@5.0.10)
+        version: 8.23.1(bufferutil@4.0.9)(utf-8-validate@5.0.10)
     devDependencies:
       '@babel/cli':
         specifier: ^7.17.0
@@ -44,7 +44,7 @@ importers:
         version: 8.18.1
       axios:
         specifier: ^1.15.2
-        version: 1.15.2
+        version: 1.15.2(debug@4.4.3)
       cpx:
         specifier: ^1.5.0
         version: 1.5.0
@@ -763,6 +763,9 @@ packages:
   '@eulerstream/euler-api-sdk@0.3.0':
     resolution: {integrity: sha512-QvMdqxwhmPF8bkBAPbInmndR3wT0fGZazCD7wGI+w9XU+bAbrawOAEA/xuGEUk7MsrP0MJDnfSvJ18vAHSFcTA==}
     engines: {node: '>=10.0.0'}
+    deprecated: |-
+      Moved to 'tiktok-live-api-sdk' — 
+        https://www.npmjs.com/package/tiktok-live-api-sdk
 
   '@jridgewell/gen-mapping@0.3.13':
     resolution: {integrity: sha512-2kkt/7niJ6MgEPxF0bYdQ6etZaA+fQvDcLKckhy1yIQOzaoKjBBjSj63/aLVjYE3qhRt5dvM+uUyfCg6UKCBbA==}
@@ -2301,6 +2304,7 @@ packages:
   tsconfck@3.1.6:
     resolution: {integrity: sha512-ks6Vjr/jEw0P1gmOVwutM3B7fWxoWBL2KRDb1JfqGVawBmO5UsvmWOQFGHBPl5yxYz4eERr19E6L7NMv+Fej4w==}
     engines: {node: ^18 || >=20}
+    deprecated: unmaintained
     hasBin: true
     peerDependencies:
       typescript: ^5.0.0
@@ -2505,8 +2509,8 @@ packages:
   wrappy@1.0.2:
     resolution: {integrity: sha512-l4Sp/DRseor9wL6EvV2+TuQn63dMkPjZ/sp9XkghTEbV9KlPS1xUsZ3u7/IQO4wxtcFB4bgpQPRcR3QCvezPcQ==}
 
-  ws@8.18.2:
-    resolution: {integrity: sha512-DMricUmwGZUVr++AEAe2uiVM7UoO9MAVZMDu05UQOaUII0lp+zOzLLU4Xqh/JvTqklB1T4uELaaPBKyjE1r4fQ==}
+  ws@8.23.1:
+    resolution: {integrity: sha512-1rzWDSN0NOi3tpwgHsQExjWRoKUGtjCkJ2gZRaaRtzhYLboMytOI9pj9PU7yCgY37auqdd4OyLofZDbkeuZmPA==}
     engines: {node: '>=10.0.0'}
     peerDependencies:
       bufferutil: ^4.0.1
@@ -3298,9 +3302,9 @@ snapshots:
   '@esbuild/win32-x64@0.27.7':
     optional: true
 
-  '@eulerstream/euler-api-sdk@0.3.0':
+  '@eulerstream/euler-api-sdk@0.3.0(debug@4.4.3)':
     dependencies:
-      axios: 1.15.2
+      axios: 1.15.2(debug@4.4.3)
     transitivePeerDependencies:
       - debug
 
@@ -3596,9 +3600,9 @@ snapshots:
 
   atob@2.1.2: {}
 
-  axios@1.15.2:
+  axios@1.15.2(debug@4.4.3):
     dependencies:
-      follow-redirects: 1.16.0
+      follow-redirects: 1.16.0(debug@4.4.3)
       form-data: 4.0.5
       proxy-from-env: 2.1.0
     transitivePeerDependencies:
@@ -3833,7 +3837,7 @@ snapshots:
     dependencies:
       '@types/node': 20.19.25
       form-data: 4.0.4
-      ws: 8.18.2(bufferutil@4.0.9)(utf-8-validate@5.0.10)
+      ws: 8.23.1(bufferutil@4.0.9)(utf-8-validate@5.0.10)
     transitivePeerDependencies:
       - bufferutil
       - utf-8-validate
@@ -4030,7 +4034,9 @@ snapshots:
 
   find-index@0.1.1: {}
 
-  follow-redirects@1.16.0: {}
+  follow-redirects@1.16.0(debug@4.4.3):
+    optionalDependencies:
+      debug: 4.4.3
 
   for-in@1.0.2: {}
 
@@ -5022,7 +5028,7 @@ snapshots:
 
   wrappy@1.0.2: {}
 
-  ws@8.18.2(bufferutil@4.0.9)(utf-8-validate@5.0.10):
+  ws@8.23.1(bufferutil@4.0.9)(utf-8-validate@5.0.10):
     optionalDependencies:
       bufferutil: 4.0.9
       utf-8-validate: 5.0.10
